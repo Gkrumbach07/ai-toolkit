@@ -2,7 +2,7 @@ name: Build and Push Image
 
 on:
   push:
-    branches: [mobile-responsive]
+    branches: [homelab]
   workflow_dispatch:
 
 permissions:
